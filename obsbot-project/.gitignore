@@ -1,0 +1,26 @@
+
+
+# --- Build çıktıları ---
+cpp-worker/build/
+cpp-worker/vcpkg_installed/
+cpp-worker/vcpkg-manifest-install.log
+*.exe
+*.obj
+*.o
+
+# --- Python ---
+python-core/.venv/
+python-core/__pycache__/
+python-core/**/__pycache__/
+*.pyc
+python-core/.env
+
+# --- Node / web-panel ---
+web-panel/node_modules/
+web-panel/dist/
+web-panel/build/
+
+# --- Genel ---
+.DS_Store
+Thumbs.db
+*.log

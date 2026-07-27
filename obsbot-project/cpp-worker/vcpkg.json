@@ -1,0 +1,10 @@
+{
+  "name": "cpp-worker",
+  "version": "0.1.0",
+  "description": "OBSBOT donanim servisi - ZeroMQ/JSON bagimliliklari (SDK'nin kendisi hariç, bkz. docs/SDK_SETUP.md)",
+  "builtin-baseline": "40f3c709db80acf154ac4b17a1f83c564ebd022e",
+  "dependencies": [
+    "cppzmq",
+    "nlohmann-json"
+  ]
+}
